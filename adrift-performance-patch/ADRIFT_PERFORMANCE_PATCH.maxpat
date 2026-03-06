@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 62.0, 73.0, 582.0, 387.0 ],
+		"rect" : [ 62.0, 72.0, 582.0, 387.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 9.0,
@@ -120,7 +120,7 @@
 					"presentation" : 1,
 					"presentation_linecount" : 4,
 					"presentation_rect" : [ 292.5, 38.5, 229.0, 50.0 ],
-					"text" : "- Wi-Fi OFF\n- Do not disturb ON\n- System sound out BlackHole and muted\n- Confirm settings in Max's Audio Status"
+					"text" : "- Wi-Fi OFF\n- Do not disturb ON\n- System sound out BlackHole and muted\n- Confirm settings in Audio Status window"
 				}
 
 			}
@@ -61412,14 +61412,14 @@
 ,
 		"dependency_cache" : [ 			{
 				"name" : "adrift-glitch.maxpat",
-				"bootpath" : "~/Documents/Workspace/GitHub/duo-axis/electronics/adrift-performance-patch",
+				"bootpath" : "~/Documents/Workspace/GitHub/adrift/adrift-performance-patch",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "adrift-oscillators.maxpat",
-				"bootpath" : "~/Documents/Workspace/GitHub/duo-axis/electronics/adrift-performance-patch",
+				"bootpath" : "~/Documents/Workspace/GitHub/adrift/adrift-performance-patch",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
@@ -61427,7 +61427,7 @@
 , 			{
 				"name" : "cnmat_blue.gif",
 				"bootpath" : "~/Documents/Max 8/Library/CNMAT-MMJ-Depot/media/Images",
-				"patcherrelativepath" : "../../../../../Max 8/Library/CNMAT-MMJ-Depot/media/Images",
+				"patcherrelativepath" : "../../../../Max 8/Library/CNMAT-MMJ-Depot/media/Images",
 				"type" : "GIFf",
 				"implicit" : 1
 			}
@@ -61442,20 +61442,20 @@
 , 			{
 				"name" : "pan2S.maxpat",
 				"bootpath" : "~/Library/Application Support/Cycling '74/Max 8/Examples/spatialization/panning/lib",
-				"patcherrelativepath" : "../../../../../../Library/Application Support/Cycling '74/Max 8/Examples/spatialization/panning/lib",
+				"patcherrelativepath" : "../../../../../Library/Application Support/Cycling '74/Max 8/Examples/spatialization/panning/lib",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "pi-decrate.maxpat",
-				"bootpath" : "~/Documents/Workspace/GitHub/duo-axis/electronics/adrift-performance-patch",
+				"bootpath" : "~/Documents/Workspace/GitHub/adrift/adrift-performance-patch",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "pitch-stutter~.maxpat",
-				"bootpath" : "~/Documents/Workspace/GitHub/duo-axis/electronics/adrift-performance-patch",
+				"bootpath" : "~/Documents/Workspace/GitHub/adrift/adrift-performance-patch",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
@@ -61467,7 +61467,7 @@
 , 			{
 				"name" : "uc_disclaimer.maxpat",
 				"bootpath" : "~/Documents/Max 8/Library/CNMAT-MMJ-Depot/patchers/depot_support",
-				"patcherrelativepath" : "../../../../../Max 8/Library/CNMAT-MMJ-Depot/patchers/depot_support",
+				"patcherrelativepath" : "../../../../Max 8/Library/CNMAT-MMJ-Depot/patchers/depot_support",
 				"type" : "JSON",
 				"implicit" : 1
 			}
