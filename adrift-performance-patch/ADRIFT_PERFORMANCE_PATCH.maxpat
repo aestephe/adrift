@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 62.0, 72.0, 582.0, 387.0 ],
+		"rect" : [ 347.0, 61.0, 582.0, 387.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 9.0,
@@ -40,6 +40,18 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-98",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "signal" ],
+					"patching_rect" : [ 40.0, 802.0, 32.0, 19.0 ],
+					"text" : "*~ 1.2"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"fontname" : "Helvetica",
 					"fontsize" : 11.0,
 					"id" : "obj-97",
@@ -61,9 +73,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 4,
 					"numoutlets" : 0,
-					"patching_rect" : [ 156.5, 803.200012000000015, 58.0, 19.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 46.0, 297.0, 58.0, 19.0 ],
+					"patching_rect" : [ 156.5, 829.200012000000015, 58.0, 19.0 ],
 					"text" : "dac~ 1 2 3 4"
 				}
 
@@ -1880,7 +1890,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 203.0, 708.0, 50.0, 22.0 ],
-									"text" : "2"
+									"text" : "5"
 								}
 
 							}
@@ -3004,7 +3014,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 647.0, 720.5, 185.0, 49.0 ],
-									"text" : ";\radrift-oscillators-new-pitch 53.;\r"
+									"text" : ";\radrift-oscillators-new-pitch 58.;\r"
 								}
 
 							}
@@ -6977,7 +6987,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 254.0, 236.0, 40.0, 35.0 ],
-									"text" : "2 53."
+									"text" : "2 58."
 								}
 
 							}
@@ -60160,7 +60170,9 @@
 					"maxclass" : "newobj",
 					"numinlets" : 4,
 					"numoutlets" : 0,
-					"patching_rect" : [ 141.5, 788.200012000000015, 58.0, 19.0 ],
+					"patching_rect" : [ 110.5, 800.200012000000015, 58.0, 19.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 41.5, 292.5, 58.0, 19.0 ],
 					"text" : "dac~ 1 2 3 4"
 				}
 
@@ -60807,7 +60819,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-14", 0 ],
+					"destination" : [ "obj-98", 0 ],
 					"order" : 3,
 					"source" : [ "obj-85", 0 ]
 				}
@@ -60893,6 +60905,13 @@
 					"destination" : [ "obj-94", 0 ],
 					"order" : 0,
 					"source" : [ "obj-93", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-14", 0 ],
+					"source" : [ "obj-98", 0 ]
 				}
 
 			}
