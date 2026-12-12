@@ -40,6 +40,48 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-106",
+					"maxclass" : "toggle",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 144.5, 852.0, 24.0, 24.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 75.5, 325.250015000000076, 24.0, 24.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-102",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 101.0, 852.0, 29.5, 19.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 41.5, 327.750015000000076, 29.5, 19.0 ],
+					"text" : "open"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-99",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "signal" ],
+					"patching_rect" : [ 40.0, 874.750015000000076, 46.0, 19.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 41.5, 351.250015000000076, 46.0, 19.0 ],
+					"text" : "sfrecord~"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-98",
 					"maxclass" : "newobj",
 					"numinlets" : 2,
@@ -64,17 +106,6 @@
 					"presentation_linecount" : 2,
 					"presentation_rect" : [ 117.0, 288.0, 256.5, 28.0 ],
 					"text" : "the output of this patch is a mono signal\n<-- it is currently being sent out these channel(s)"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-40",
-					"maxclass" : "newobj",
-					"numinlets" : 4,
-					"numoutlets" : 0,
-					"patching_rect" : [ 156.5, 829.200012000000015, 58.0, 19.0 ],
-					"text" : "dac~ 1 2 3 4"
 				}
 
 			}
@@ -1890,7 +1921,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 203.0, 708.0, 50.0, 22.0 ],
-									"text" : "5"
+									"text" : "1"
 								}
 
 							}
@@ -3014,7 +3045,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 647.0, 720.5, 185.0, 49.0 ],
-									"text" : ";\radrift-oscillators-new-pitch 58.;\r"
+									"text" : ";\radrift-oscillators-new-pitch 48.;\r"
 								}
 
 							}
@@ -6987,7 +7018,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 254.0, 236.0, 40.0, 35.0 ],
-									"text" : "2 58."
+									"text" : "1 48."
 								}
 
 							}
@@ -60279,6 +60310,20 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-99", 0 ],
+					"source" : [ "obj-102", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-99", 0 ],
+					"source" : [ "obj-106", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-13", 1 ],
 					"order" : 0,
 					"source" : [ "obj-12", 0 ]
@@ -60911,6 +60956,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-14", 0 ],
+					"order" : 0,
+					"source" : [ "obj-98", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-99", 0 ],
+					"order" : 1,
 					"source" : [ "obj-98", 0 ]
 				}
 
